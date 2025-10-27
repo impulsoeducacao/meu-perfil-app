@@ -50,20 +50,4 @@ Aplicativo móvel desenvolvido em React Native para exibição de perfil pessoal
 - Styled Components (se aplicável)
 - Outras bibliotecas relevantes
 
-## 📱 Funcionalidades
 
-- Visualização do perfil do usuário
-- Edição de informações pessoais
-- Outras funcionalidades implementadas
-
-## 📝 Licença
-
-Este projeto está sob a licença MIT. Consulte o arquivo [LICENSE](LICENSE) para obter mais detalhes.
-
-## ✨ Contribuições
-
-Contribuições são bem-vindas! Sinta-se à vontade para abrir uma issue ou enviar um pull request.
-
----
-
-Desenvolvido com ❤️ por Prof. Cleveson Abreu
